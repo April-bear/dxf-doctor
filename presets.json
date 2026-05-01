@@ -1,0 +1,46 @@
+{
+  "控规": {
+    "standard": "CJJ/T 97-2003",
+    "description": "控制性详细规划图 — 用地边界必须闭合（面积统计/模型拉升依赖）",
+    "closure_required_layers": [
+      "用地边界*", "用地*边界*", "道路红线*", "规划范围*",
+      "地块*", "LAND*BOUNDARY*", "PLOT*", "RED*LINE*",
+      "FQ_A_*", "FQ_HA_*"
+    ],
+    "closure_exempt_layers": [
+      "道路中心线*", "CENTER*", "标注*", "DIM*",
+      "文字*", "TEXT*", "ANNO*", "辅助*", "参考*"
+    ]
+  },
+  "修规": {
+    "standard": "CJJ/T 97-2003",
+    "description": "修建性详细规划图 — 地块边界和建筑轮廓必须闭合",
+    "closure_required_layers": [
+      "地块边界*", "建筑轮廓*", "用地范围*", "建筑*",
+      "BUILDING*", "PLOT*", "BLOCK*BOUNDARY*",
+      "绿地*边界*", "水体*边界*"
+    ],
+    "closure_exempt_layers": [
+      "道路中心线*", "CENTER*", "管线*", "PIPE*",
+      "标注*", "DIM*", "文字*", "TEXT*", "ANNO*"
+    ]
+  },
+  "施工图": {
+    "standard": "GB/T 50104-2010",
+    "description": "建筑施工图 — 墙体和房间边界必须闭合",
+    "closure_required_layers": [
+      "墙体*", "WALL*", "柱*", "COLUMN*",
+      "房间边界*", "ROOM*", "SPACE*"
+    ],
+    "closure_exempt_layers": [
+      "标注*", "DIM*", "轴线*", "AXIS*", "GRID*",
+      "文字*", "TEXT*", "门*", "DOOR*", "窗*", "WINDOW*"
+    ]
+  },
+  "通用": {
+    "standard": "GB/T 18617.1-2002",
+    "description": "通用检查 — 不指定闭合要求图层，仅做全局统计和卫生检查",
+    "closure_required_layers": [],
+    "closure_exempt_layers": []
+  }
+}
